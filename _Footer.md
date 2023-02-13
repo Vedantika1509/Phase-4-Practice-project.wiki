@@ -1,3 +1,0 @@
-hello all
-
-gm all
